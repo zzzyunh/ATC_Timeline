@@ -1,2 +1,8 @@
-# ATC_Timeline
-Active Timeline Completion (ATC): gap-aware, question-driven evidence acquisition for open-domain timeline summarization.
+
+
+
+# Active Timeline Completion (ATC)
+
+Official repository for **Active Timeline Completion (ATC)**.
+
+Code and resources will be released soon.
